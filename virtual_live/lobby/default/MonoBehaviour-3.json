@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1304204804231740188
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 86881204135450158
+  },
+  "m_Name": "",
+  "enterArea": {
+    "m_FileID": 0,
+    "m_PathID": -6277803652853528732
+  },
+  "navMeshData": {
+    "m_FileID": 0,
+    "m_PathID": 5064437179439591960
+  },
+  "openCanvasRoot": {
+    "m_FileID": 0,
+    "m_PathID": 8491089179167665283
+  },
+  "iconRootPins": [],
+  "focusMaxLeft": -7.0,
+  "focusMaxRight": 7.0,
+  "focusMaxNear": -2.5,
+  "focusMaxFar": 10.0,
+  "fountain": {
+    "m_FileID": 0,
+    "m_PathID": -1163639649338747099
+  },
+  "ringDisplayRenderer": {
+    "m_FileID": 0,
+    "m_PathID": 3592088467535488007
+  }
+}
