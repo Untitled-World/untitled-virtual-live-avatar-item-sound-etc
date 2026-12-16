@@ -1,0 +1,69 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6102864024924585076
+  },
+  "m_Name": "0004",
+  "spotLightOuterColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "spotLightPosition": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": -5.0
+  },
+  "spotLightRadiusNear": 7.0,
+  "spotLightRadiusFar": 10.0,
+  "itemSpawnOffset": 1.0,
+  "itemSpawnAreaSize": {
+    "x": 11.0,
+    "y": 0.5
+  },
+  "itemBaseScale": 1.4500000476837158,
+  "itemBaseHeight": -0.4000000059604645,
+  "itemOverrideParameters": [
+    {
+      "itemId": 46,
+      "height": -0.2800000011920929,
+      "scale": 1.4500000476837158
+    },
+    {
+      "itemId": 5,
+      "height": -0.6499999761581421,
+      "scale": 1.4500000476837158
+    },
+    {
+      "itemId": 79,
+      "height": -0.20000000298023224,
+      "scale": 1.2999999523162842
+    }
+  ],
+  "messageCanvasPosition": {
+    "x": 0.0,
+    "y": 2.299999952316284,
+    "z": 0.5
+  },
+  "messageCanvasFarScale": 0.005499999970197678,
+  "messageCanvasNearScale": 0.004124999977648258,
+  "stampBaseScale": 0.20000000298023224,
+  "stampScaleAmplification": 4.0,
+  "isViewFarAvatarPenlight": 1,
+  "avatarActiveBoxCenter": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": -8.800000190734863
+  },
+  "avatarActiveBoxSize": {
+    "x": 30.299999237060547,
+    "y": 4.0,
+    "z": 15.699999809265137
+  }
+}
